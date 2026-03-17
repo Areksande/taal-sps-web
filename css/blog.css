@@ -1,0 +1,104 @@
+/*
+Template Name: Foot Goal
+File: Layout CSS
+Author: TemplatesOnWeb
+Author URI: https://www.templateonweb.com/
+Licence: <a href="https://www.templateonweb.com/license">Website Template Licence</a>
+*/
+/*********************blog****************/
+
+/* Blog grid — improved card layout, spacing, responsive */
+/* Container Fix: Ensures the grid is centered and has a clean max-width */
+#blog .blog1 {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  
+}
+
+#blog .blog1r1 { 
+  display: flex; 
+  gap: 20px; 
+  align-items: stretch; /* Forces all cards in a row to be the same height */
+  justify-content: center;
+}
+
+/* Card Fix */
+.blog1ri {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(22,40,70,0.06);
+  transition: all .2s ease;
+  
+  /* Flex settings for internal alignment */
+  display: flex;
+  flex-direction: column;
+  height: 100%; 
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Image Fix: Ensures the image always fills the top width perfectly */
+.blog1ri img.iw {
+  width: 100%;
+  height: 220px; /* Fixed height for uniformity */
+  object-fit: cover; /* Prevents stretching/squishing */
+  border-radius: 6px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Content Alignment: Pushes the "date" or "footer" to the bottom */
+.blog1ri p.font_16 {
+  flex-grow: 1; /* This pushes the element below it to the bottom of the card */
+  margin-bottom: 15px;
+}
+
+/* Card */
+.blog1ri{
+  background:#fff;
+  padding:14px;
+  border-radius:8px;
+  box-shadow:0 6px 18px rgba(22,40,70,0.06);
+  transition:transform .18s ease,box-shadow .18s ease;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+}
+.blog1ri:hover{ transform:translateY(-6px); box-shadow:0 20px 40px rgba(22,40,70,0.09); }
+
+/* Image */
+.blog1ri img.iw{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border-radius:6px;
+  margin-bottom:10px;
+}
+
+
+
+/* Meta & titles */
+.blog1ri h6{ color:#9aa3ad; font-size:13px; margin:6px 0; }
+.blog1ri h5 a{ color:#1e73be; font-weight:700; font-size:15px; text-decoration:none; }
+.blog1ri h5.normal{ color:#6c757d; font-weight:600; font-size:13px; margin-top:auto; }
+
+/* Excerpt text */
+.blog1ri p.font_16{ color:#646b71; font-size:14px; line-height:1.45; margin:10px 0; }
+
+/* Pagination */
+.pages ul{ list-style:none; padding:0; margin:24px 0 0; display:inline-flex; gap:8px; }
+.pages ul li{ display:inline-block; }
+.pages ul li a{ display:inline-block; padding:8px 12px; border-radius:6px; background:#fff; color:#333; border:1px solid #e6e9ec; text-decoration:none; }
+.pages ul li.act a{ background:#1e73be; color:#fff; border-color:#1e73be; }
+
+/* Responsive: stack columns on small screens */
+@media (max-width:991px){
+  #blog .blog1r1{ flex-wrap:wrap; }
+  #blog .blog1r1 > .col-sm-4{ flex:0 0 50%; max-width:50%; }
+}
+@media (max-width:575px){
+  #blog .blog1r1 > .col-sm-4{ flex:0 0 100%; max-width:100%; }
+  .blog1ri img.iw{ height:180px; }
+}

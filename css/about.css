@@ -1,0 +1,215 @@
+/*
+Template Name: Foot Goal
+File: Layout CSS
+Author: TemplatesOnWeb
+Author URI: https://www.templateonweb.com/
+Licence: <a href="https://www.templateonweb.com/license">Website Template Licence</a>
+*/
+/*********************about****************/
+#about{
+padding-top:40px;
+padding-bottom:40px; 
+ }
+#visit{
+    position: relative;
+    overflow: hidden;
+}
+.visit-bg-video{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.visit_m{
+    position: relative;
+    z-index: 2;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    background: #000000ad;
+}
+.visit_r{
+    border-bottom:1px solid #333;
+    padding-bottom:30px;
+    margin-top:30px; 
+}
+.visit_rr span{
+    font-size:80px;
+    line-height:0; 
+}
+
+.visit_rr span{
+font-size:70px!important; 
+ }
+/* Container and Section Spacing */
+#league {
+  padding: 60px 0;
+  background: #f9f9f9;
+}
+
+.team_h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.head_1.big {
+  font-size: 2.5rem;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* The Card Wrapper */
+.league_1i {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 30px; /* Space between rows */
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.league_1i:hover {
+  transform: translateY(-10px);
+}
+
+/* Image Handling */
+.league_1i img.iw {
+         /* Makes image responsive to card width */
+    /* Keeps icons from getting too huge */
+  height: 150px;     /* Fixed height for uniformity */
+  object-fit: cover; /* Prevents stretching */
+ /* Circular images */
+  margin: 0 auto 15px auto;
+  display: block;
+}
+
+/* Title Styling */
+.league_1i h4.bold {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 10px 0 0;
+  color: #222;
+}
+
+/* Clearfix (to ensure rows wrap correctly if heights vary) */
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+
+
+#team_h {
+  padding: 60px 20px; /* Added side padding for mobile */
+  background: #f5f7fa;
+  font-family: sans-serif; /* Ensuring a clean look */
+}
+
+.head_1 {
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: center; /* Center the heading */
+}
+
+.org-level {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+/* Base Card Styles */
+.org-card, .org-card1 {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px; /* Standardized width for better alignment */
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect for all cards */
+.org-card:hover, .org-card1:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Image Styles */
+.org-card img, .org-card1 img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #f0f0f0; /* Adds a nice frame */
+}
+
+/* Typography */
+.org-card h4, .org-card1 h4 {
+  margin: 10px 0 5px;
+  font-weight: 600;
+  color: #333;
+}
+
+.org-card p, .org-card1 p {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+/* Highlighted Header Style */
+.head {
+  background: #003cff;
+  color: white;
+  padding: 10px;
+  border-radius: 8px 8px 0 0; /* Rounds only the top */
+  margin: -20px -20px 15px -20px; /* Flushes the header to the card edges */
+}
+
+.head1 {
+  background: #ec7607;
+  color: white;
+  padding: 10px;
+  border-radius: 8px 8px 0 0; /* Rounds only the top */
+  margin: -20px -20px 15px -20px; /* Flushes the header to the card edges */
+}
+
+
+/*********************about_end****************/
+
+
+@media screen and (max-width : 767px){
+#about{
+text-align:center; 
+ }
+.about_1r{
+margin-top:15px; 
+ }
+#league{
+text-align:center; 
+ }
+.league_1i{
+margin-top:10px; 
+ }
+}
+
+@media (min-width:768px) and (max-width:991px) {
+.visit_rr span{
+font-size:50px!important; 
+ }
+ }
+@media (min-width:992px) and (max-width:1200px) {
+ .visit_rr span{
+font-size:50px!important; 
+ }
+  }
+@media (min-width:1201px) and (max-width:1352px) {
+
+ }

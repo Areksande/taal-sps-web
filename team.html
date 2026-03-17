@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Taal SPS | MAPEH Department</title>
+	<link href="css/bootstrap.min.css" rel="stylesheet">
+	<link href="css/global.css" rel="stylesheet">
+	<link href="css/blog.css" rel="stylesheet">
+	<link rel="icon" type="image/png" href="img/taal logo.png">
+	<link href="css/index.css" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
+	<link href="https://fonts.googleapis.com/css2?family=Mukta&display=swap" rel="stylesheet">
+	<script src="js/jquery-2.1.1.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+</head>
+<style>
+    /* Main Container */
+    .mapeh-section {
+        padding: 40px 20px;
+        background-color: #ffffff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .mapeh-title {
+        text-align: center;
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: #2c3e50;
+        margin-bottom: 40px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        position: relative;
+    }
+
+    .mapeh-title::after {
+        content: '';
+        display: block;
+        width: 80px;
+        height: 4px;
+        background: #e74c3c;
+        margin: 10px auto;
+    }
+
+    /* The Responsive Grid */
+    .mapeh-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    /* The Player Card */
+    .player-card {
+        background: #fff;
+        border-radius: 15px;
+		height: 25em;
+        overflow: hidden;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        transition: all 0.3s ease;
+        border-bottom: 5px solid #e74c3c; /* Accent color */
+        text-align: center;
+    }
+
+    .player-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+
+    .img-container {
+        background: #eee;
+        height: 250px;
+        overflow: hidden;
+    }
+
+    .img-container img {
+        width: 100%;
+        height: 120%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+    .player-card:hover img {
+        transform: scale(1.1);
+    }
+
+    .player-info {
+        padding: 20px;
+    }
+
+    .player-info h4 {
+        margin: 0;
+        font-size: 1.25rem;
+        color: #333;
+    }
+
+    .player-info h4 a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .player-role {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 5px 15px;
+        background: #e74c3c;
+        color: #fff;
+        font-size: 0.8rem;
+        border-radius: 20px;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+</style>
+<body>
+	<section id="top">
+		<div class="container">
+			<div class="row">
+				<div class="top_1 clearfix">
+					<div class="col-sm-8">
+						<div class="top_1l clearfix">
+							<ul>
+								<li><i class="fa fa-envelope-o col_1"></i> <a class="col_2"
+										href="#">300747@deped.gov.ph</a></li>
+								<li class="col_2"><i class="fa fa-street-view col_1"></i>Macam St., Taal, Bocaue,
+									Bulacan</li>
+							</ul>
+						</div>
+					</div>
+					<div class="col-sm-4">
+						<div class="top_1r text-right clearfix">
+							<ul class="social-network social-circle mgt">
+								<li><a href="#" class="icoRss" title="Rss"><i class="fa fa-rss"></i></a></li>
+								<li><a href="#" class="icoFacebook" title="Facebook"><i class="fa fa-facebook"></i></a>
+								</li>
+								<li><a href="#" class="icoTwitter" title="Twitter"><i class="fa fa-twitter"></i></a>
+								</li>
+								<li><a href="#" class="icoGoogle" title="Google +"><i class="fa fa-google-plus"></i></a>
+								</li>
+								<li><a href="#" class="icoLinkedin" title="Linkedin"><i class="fa fa-linkedin"></i></a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="header_t">
+		<div class="container">
+			<div class="row">
+				<div class="header_t1 clearfix">
+					<div class="col-sm-4">
+						<div class="header_t1l clearfix">
+							<h2><a class="col" href="index.html"><img src="img/taal logo.png" class="col_1"
+										alt="TAAL Logo" style="width:50px; height:auto;"> TAAL <span class="col_1"> SPS
+									</span></a></h2>
+						</div>
+					</div>
+					<div class="col-sm-4">
+						<div class="header_t1m clearfix">
+							<p class="col_2">Official Website For Taal SPS</p>
+						</div>
+					</div>
+					<div class="col-sm-4">
+						<div class="header_t1r clearfix">
+							<div class="input-group clearfix">
+								<input type="text" class="form-control" placeholder="Search...">
+								<span class="input-group-btn">
+									<button class="btn btn-primary" type="button">
+										<i class="fa fa-search"></i></button>
+								</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="header" class="clearfix cd-secondary-nav">
+		<nav class="navbar nav_t">
+			<div class="container">
+				<div class="navbar-header page-scroll">
+					<button type="button" class="navbar-toggle" data-toggle="collapse"
+						data-target="#bs-example-navbar-collapse-1">
+						<span class="sr-only">Toggle navigation</span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+						<a class="col navbar-brand" href="index.html"><img src="img/taal logo.png" class="col_1"
+							alt="TAAL Logo" style="width:50px; height:auto;"> TAAL <span class="col_1"> SPS </span></a>
+				</div>
+				<!-- Brand and toggle get grouped for better mobile display -->
+				<!-- Collect the nav links, forms, and other content for toggling -->
+				<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+					<ul class="nav navbar-nav">
+						<li><a class="m_tag" href="index.html">Home</a></li>
+						<li><a class="m_tag" href="about.html">About</a></li>
+						<li class="dropdown">
+							<a class="m_tag" href="#" data-toggle="dropdown" role="button"
+								aria-expanded="false">Blog<span class="caret"></span></a>
+							<ul class="dropdown-menu drop_3" role="menu">
+								<li><a href="blog.html">Activities</a></li>
+								<li><a class="border_none" href="blog_detail.html">SPS Best Practice</a></li>
+							</ul>
+						</li>
+						<li><a class="m_tag active_tab" href="team.html">Team</a></li>
+						<li><a class="m_tag" href="contact.html">Contact</a></li>
+						<li class="dropdown">
+							<a class="m_tag" href="#" data-toggle="dropdown" role="button"
+								aria-expanded="false">Pages<span class="caret"></span></a>
+							<ul class="dropdown-menu drop_3" role="menu">
+								<li><a href="about.html">About</a></li>
+								<li><a href="team.html">Team</a></li>
+								<li><a class="border_none" href="contact.html">Contact</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+				<!-- /.navbar-collapse -->
+			</div>
+			<!-- /.container-fluid -->
+		</nav>
+
+	</section>
+
+	<section id="center" class="clearfix center_blog">
+		<div class="container">
+			<div class="row">
+				<div class="center_blog1 clearfix">
+					<div class="col-sm-12">
+						<h2 class="mgt">MAPEH DEPARTMENT</h2>
+						<p>Special Program in Sports</p>
+					</div>
+				</div>
+				<div class="center_blog2 clearfix">
+					<div class="col-sm-4">
+
+					</div>
+					<div class="col-sm-8">
+						<div class="center_blog2r clearfix">
+							<h5 class="mgt col_2"><a class="col" href="#">Home</a> / Our Team </h5>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="blog" class="clearfix">
+		<div class="container">
+			<div class="row">
+				<div class="blog1 clearfix">
+					<div class="col-sm-3 space_left">
+						<div class="blog1l clearfix">
+						</div>
+								
+							</div>
+						</div>
+					</div>
+					<section class="mapeh-section">
+						<h4 class="mapeh-title">MAPEH Department</h4>
+
+						<div class="mapeh-grid">
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m0.png" alt="Ante Dapibus">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">LAMBERTO A. NICOLAS</a></h4>
+									<span class="player-role">Athletics – (4)  time  Palarong Pambansa Coach</span>
+								</div>
+							</div>
+
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m1.png" alt="Semp Port">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">JOEVANIE S. MANERO</a></h4>
+									<span class="player-role">Aero – Gymnastic (1) time Palarong Pambansa Coach</span>
+								</div>
+							</div>
+
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m2.png" alt="Ante Dapibus">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">MARK LESTER B. DELA CRUZ</a></h4>
+									
+								</div>
+							</div>
+
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m3.png" alt="Nulla Quis">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">JENNY C. NICOLAS</a></h4>
+									<span class="player-role">Aerobic gymnastic – 1 time Provincial Athletic Meet Coach</span>
+								</div>
+							</div>
+
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m5.png" alt="Nulla Quis">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">LEINBERT C. NICOLAS</a></h4>
+									<span class="player-role">Athletics</span>
+								</div>
+							</div>
+
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m6.png" alt="Nulla Quis">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">JOHN MARCO DELA CRUZ</a></h4>
+									<span class="player-role">Arnis – 2 time CLRAA Coach</span>
+								</div>
+							</div>
+
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m7.png" alt="Nulla Quis">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">MARLON PASCUAL</a></h4>
+									<span class="player-role">Chess – 5  time  Provincial Meet Coach</span>
+								</div>
+							</div>
+
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m8.png" alt="Nulla Quis">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">CINDY SANTOS</a></h4>
+									<span class="player-role">Athletics -  1 time CLRAA Coach</span>
+								</div>
+							</div>
+
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m9.png" alt="Nulla Quis">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">ELEANORA L. TANGUILIG</a></h4>
+									
+								</div>
+							</div>
+							
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m10.png" alt="Nulla Quis">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">MARK DAYVEED E. BABOR</a></h4>
+									<span class="player-role">Volleyball – 1 time CLRAA Coach (Athletics)</span>
+								</div>
+							</div>
+
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m11.png" alt="Nulla Quis">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">CLARISSA L. DELA CRUZ</a></h4>
+		
+								</div>
+							</div>
+
+							<div class="player-card">
+								<div class="img-container">
+									<img src="img/m12.png" alt="Nulla Quis">
+								</div>
+								<div class="player-info">
+									<h4><a href="#">VONN RYAN V. BESA</a></h4>
+									<span class="player-role">Chess/Arnis – 1 time CLRAA Coach (Arnis)</span>
+								</div>
+							</div>
+
+
+						</div>
+					</section>
+				</div>
+			</div>
+		</div>
+		</div>
+	</section>
+
+
+	<section id="footer_bottom">
+		<div class="container">
+			<div class="row">
+				<div class="footer_b clearfix">
+					<div class="col-sm-5 space_left">
+						<div class="footer_br clearfix">
+							<ul class="mgt">
+
+							</ul>
+						</div>
+					</div>
+					<div class="col-sm-7 space_left">
+						<div class="footer_bl  text-right clearfix">
+							<p class="mgt">© 2025 Official SPS. All Rights Reserved <a class="col_1"></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<script>
+		$(document).ready(function () {
+
+			/*****Fixed Menu******/
+			var secondaryNav = $('.cd-secondary-nav'),
+				secondaryNavTopPosition = secondaryNav.offset().top;
+			$(window).on('scroll', function () {
+				var navbar_height = document.querySelector('.navbar').offsetHeight;
+				var top = 30;
+				if ($(window).scrollTop() > secondaryNavTopPosition) {
+					secondaryNav.addClass('is-fixed');
+					$("body").css("padding-top", navbar_height);
+				} else {
+					secondaryNav.removeClass('is-fixed');
+					$("body").css("padding-top", 0);
+				}
+			});
+
+		});
+	</script>
+
+</body>
+
+</html>
