@@ -91,7 +91,7 @@
 							<a class="m_tag" href="#" data-toggle="dropdown" role="button"
 								aria-expanded="false">Blog<span class="caret"></span></a>
 							<ul class="dropdown-menu drop_3" role="menu">
-								<li><a href="blog.html">Achievements</a></li>
+								<li><a href="blog.html">Activities</a></li>
 								<li><a class="border_none" href="blog_detail.html">SPS Best Practice</a></li>
 							</ul>
 						</li>
@@ -99,11 +99,10 @@
 						<li><a class="m_tag" href="contact.html">Contact</a></li>
 						<li class="dropdown">
 							<a class="m_tag" href="#" data-toggle="dropdown" role="button"
-								aria-expanded="false">Pages<span class="caret"></span></a>
+								aria-expanded="false">Files<span class="caret"></span></a>
 							<ul class="dropdown-menu drop_3" role="menu">
-								<li><a href="about.html">About</a></li>
-								<li><a href="team.html">Team</a></li>
-								<li><a class="border_none" href="contact.html">Contact</a></li>
+								<li><a href="files/CLMD-_-QAD-VALIDATED-M_E-Tool-for-SPS.pdf">CLMD-QAD-VALIDATED</a></li>
+								<li><a href="files/DO_s2015_25 - SPS.pdf">DO_S2015_25 - SPS</a></li>
 							</ul>
 						</li>
 					</ul>
@@ -493,14 +492,14 @@
 					</div>
 					<div class="col-sm-3">
 						<div class="counting_1 text-center clearfix">
-							<span><i class="fa-solid fa-fire-flame-curved"></i></span>							
+							<span><i class="fa-solid fa-fire-flame-curved"></i></span>
 							<h4>Provincial Athletic Meeet</h4>
 						</div>
 					</div>
 
 					<div class="col-sm-3">
 						<div class="counting_1 text-center clearfix">
-							<span><i class="fa-solid fa-fire-flame-curved"></i></span>							
+							<span><i class="fa-solid fa-fire-flame-curved"></i></span>
 							<h4>CLARAA</h4>
 						</div>
 					</div>
@@ -575,6 +574,12 @@
 				$(this).addClass("active");
 			});
 		});
+
+		function toggleCard(infoCard) {
+			$(infoCard).find('.details').slideToggle();
+		}
+
+		
 
 	</script>
 
